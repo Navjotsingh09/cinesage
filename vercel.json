@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install && npx prisma generate",
+  "buildCommand": "npx turbo build --filter=@cinesage/web",
+  "outputDirectory": "apps/web/.next",
+  "framework": "nextjs"
+}
