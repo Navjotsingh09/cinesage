@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd ../.. && npm install && npx prisma generate && npx turbo build --filter=@cinesage/api",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/serverless" }
+  ],
+  "functions": {
+    "api/serverless.js": {
+      "maxDuration": 30
+    }
+  }
+}
